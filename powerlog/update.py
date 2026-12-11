@@ -9,7 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from typing import Callable
 
 from .config import Settings
-from .specs import product_spec, rankable
+from .specs import fits, product_spec, rankable
 from .store import Row, Store
 from .textutil import contains_any, pick_name, valid_jan
 from .yahoo import ApiError, Offer, YahooClient, parse_offers
@@ -47,8 +47,12 @@ class RunSummary:
         return self.errors / self.requests if self.requests else 0.0
 
 
-def filter_offers(offers: list[Offer], jan: str, exclude_words=()) -> list[Offer]:
-    """JANが一致する新品の出品だけを残し、極端に安い外れ値を除く。安い順に並べて返す。"""
+def filter_offers(offers: list[Offer], jan: str, exclude_words=(), spec: dict | None = None) -> list[Offer]:
+    """JANが一致する新品の出品だけを残し、極端に安い外れ値を除く。安い順に並べて返す。
+
+    spec を渡すと、商品名が仕様と食い違う出品（同じJANで登録された別の機種・セット品）も除く。
+    全部が食い違うときは、仕様のほうが間違っている可能性があるので除かない。
+    """
     kept = [
         o
         for o in offers
@@ -57,6 +61,8 @@ def filter_offers(offers: list[Offer], jan: str, exclude_words=()) -> list[Offer
         and o.condition != "used"
         and not contains_any(o.name, exclude_words)
     ]
+    if spec:
+        kept = [o for o in kept if fits(o.name, spec)] or kept
     if len(kept) >= 3:
         med = statistics.median(o.price for o in kept)
         kept = [o for o in kept if o.price >= med * OUTLIER_RATIO]
@@ -178,7 +184,7 @@ def due_products(settings: Settings, store: Store, today: date) -> list[str]:
     """今日調べる商品（追跡中のもの＋休止中で1週間以上確認していないもの）。古い確認日順。"""
     due = []
     for jan, p in store.products.items():
-        if settings.excluded(jan):
+        if settings.excluded(jan) or spec_for(settings, jan, p).get("not_station"):
             continue
         if p.get("status", "active") == "active":
             due.append(jan)
@@ -223,7 +229,9 @@ def track(settings: Settings, store: Store, client: YahooClient, today: date, de
                 raise
             log(f"  ! {jan}: 取得に失敗 ({e})")
             continue
-        offers = filter_offers(parse_offers(payload), jan, settings.discovery.exclude_words)
+        raw = parse_offers(payload)
+        found = filter_offers(raw, jan, settings.discovery.exclude_words)
+        offers = filter_offers(raw, jan, settings.discovery.exclude_words, spec=spec_for(settings, jan, p))
         summary.checked += 1
         p["last_checked"] = day
         if offers:
@@ -237,7 +245,8 @@ def track(settings: Settings, store: Store, client: YahooClient, today: date, de
                 p["image"] = next((o.image for o in offers if o.image), "")
             if not p.get("brand"):
                 p["brand"] = next((o.brand for o in offers if o.brand), "")
-            _remember_names(p, offers)
+            # 名前は食い違う出品の分も覚える（仕様の多数決をやり直せるように）
+            _remember_names(p, found)
             summary.recorded += 1
         else:
             store.record(jan, Row(day, None, None, 0))

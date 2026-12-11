@@ -12,9 +12,10 @@ from xml.sax.saxutils import escape as xesc
 
 from ..config import Settings
 from ..ranking import compute_market
+from ..specs import fits
 from ..stats import compute
 from ..store import Store
-from ..textutil import pct_signed, yen
+from ..textutil import pct_signed, yen, pick_name
 from ..update import JST, now_jst, spec_for
 from . import pages
 from .pages import Site
@@ -105,6 +106,16 @@ def build_site(settings: Settings, data_dir: Path, out_dir: Path, *, pretty: boo
         override = settings.overrides.get(jan, {})
         if override.get("name"):
             p["name"] = override["name"]
+    specs = {jan: spec_for(settings, jan, p) for jan, p in products.items()}
+    # 「ポータブル」で引っかかっただけの別の商品は載せない
+    products = {j: p for j, p in products.items() if not specs[j].get("not_station")}
+    specs = {j: specs[j] for j in products}
+    for jan, p in products.items():
+        # 同じJANで別の機種・セット品の名前が付いていたら、仕様に合う出品名で表示する
+        if not settings.overrides.get(jan, {}).get("name") and not fits(p.get("name", ""), specs[jan]):
+            better = pick_name([n for n in p.get("raw_names") or [] if fits(n, specs[jan])])
+            if better:
+                p["name"] = better
     stats = {}
     for jan in products:
         s = compute(store.history(jan))
@@ -112,8 +123,7 @@ def build_site(settings: Settings, data_dir: Path, out_dir: Path, *, pretty: boo
             stats[jan] = s
     latest_str = store.latest_date()
     latest = date.fromisoformat(latest_str) if latest_str else None
-    specs = {jan: spec_for(settings, jan, p) for jan, p in products.items()}
-    market = compute_market(settings.segments, stats, specs, latest)
+    market =compute_market(settings.segments, stats, specs, latest)
     css = (ASSETS / "style.css").read_bytes() + (ASSETS / "chart.js").read_bytes()
     site = Site(
         settings=settings,

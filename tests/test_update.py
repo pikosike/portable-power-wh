@@ -41,6 +41,21 @@ class FilterOffersTest(unittest.TestCase):
         kept = filter_offers(parse_offers(payload), GOOD, settings().discovery.exclude_words)
         self.assertEqual([o.price for o in kept], [58000, 60000])
 
+    def test_drops_offers_that_contradict_the_spec(self):
+        # 同じJANで、別の機種（2048Wh）やソーラーパネルとのセットが出品されていても最安値に使わない
+        spec = {"capacity_wh": 3763}
+        payload = {"hits": [
+            hit(GOOD, 400000, name="DELTA 3800 Gen4 ポータブル電源 3763Wh"),
+            hit(GOOD, 420000, name="DELTA 3800 Gen4 ポータブル電源"),
+            hit(GOOD, 230000, name="DELTA 3 Max Plus 2048Wh ポータブル電源"),
+            hit(GOOD, 520000, name="DELTA 3800 Gen4 3,763Wh+ 400W軽量両面ソーラーパネル"),
+        ]}
+        kept = filter_offers(parse_offers(payload), GOOD, spec=spec)
+        self.assertEqual([o.price for o in kept], [400000, 420000])
+        # 全部が食い違うときは、仕様のほうを疑って除かない
+        only_other = {"hits": [hit(GOOD, 230000, name="DELTA 3 Max Plus 2048Wh ポータブル電源")]}
+        self.assertEqual(len(filter_offers(parse_offers(only_other), GOOD, spec=spec)), 1)
+
 
 class DiscoveryTest(unittest.TestCase):
     def test_only_power_stations_with_capacity(self):
@@ -89,7 +104,7 @@ class DiscoveryTest(unittest.TestCase):
         s = settings(retire_after_missing_days=2)
         with tempfile.TemporaryDirectory() as tmp:
             store = Store(Path(tmp))
-            store.products[GOOD] = {"jan": GOOD, "name": "x 1024Wh", "status": "active", "missing_days": 1}
+            store.products[GOOD] = {"jan": GOOD, "name": "x ポータブル電源 1024Wh", "status": "active", "missing_days": 1}
             run_update(s, store, FakeClient(), discover_enabled=False, today=DAY, log=lambda m: None)
             self.assertEqual(store.products[GOOD]["status"], "retired")
 
