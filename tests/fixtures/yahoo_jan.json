@@ -1,0 +1,62 @@
+{
+  "totalResultsAvailable": 4,
+  "totalResultsReturned": 4,
+  "firstResultsPosition": 1,
+  "request": {"query": ""},
+  "hits": [
+    {
+      "index": 1,
+      "name": "【送料無料】Crucial クルーシャル P3 Plus 1TB NVMe PCIe4.0 M.2 SSD CT1000P3PSSD8JP 国内正規品 ポイント5倍",
+      "url": "https://store.shopping.yahoo.co.jp/shop-a/ct1000p3pssd8jp.html",
+      "inStock": true,
+      "code": "shop-a_ct1000p3pssd8jp",
+      "condition": "new",
+      "price": 9980,
+      "priceLabel": {"taxable": true, "defaultPrice": 10980, "discountedPrice": 9980},
+      "point": {"amount": 0, "times": 0},
+      "shipping": {"code": 2, "name": "送料無料"},
+      "genreCategory": {"id": 1, "name": "SSD", "depth": 4},
+      "brand": {"id": 123, "name": "Crucial"},
+      "janCode": "4006381333931",
+      "image": {"small": "https://item-shopping.c.yimg.jp/i/c/a_s", "medium": "https://item-shopping.c.yimg.jp/i/g/a_m"},
+      "exImage": {"url": "https://item-shopping.c.yimg.jp/i/l/a_300", "width": 300, "height": 300},
+      "review": {"rate": 4.5, "count": 210, "url": "https://example.invalid/review"},
+      "seller": {"sellerId": "shop-a", "name": "ショップA", "url": "https://store.shopping.yahoo.co.jp/shop-a/", "isBestSeller": true, "review": {"rate": 4.62, "count": 15000}}
+    },
+    {
+      "index": 2,
+      "name": "Crucial P3 Plus 1TB CT1000P3PSSD8JP",
+      "url": "https://store.shopping.yahoo.co.jp/shop-b/item.html",
+      "inStock": true,
+      "condition": "new",
+      "price": 10480,
+      "shipping": {"code": 1, "name": "設定なし"},
+      "janCode": "4006381333931",
+      "image": {"medium": "https://item-shopping.c.yimg.jp/i/g/b_m"},
+      "review": {"rate": 0, "count": 0},
+      "seller": {"sellerId": "shop-b", "name": "ショップB", "review": {"rate": 4.1, "count": 800}}
+    },
+    {
+      "index": 3,
+      "name": "Crucial P3 Plus 1TB 中古",
+      "url": "https://store.shopping.yahoo.co.jp/shop-c/used.html",
+      "inStock": true,
+      "condition": "used",
+      "price": 6000,
+      "shipping": {"code": 1},
+      "janCode": "4006381333931",
+      "seller": {"sellerId": "shop-c", "name": "ショップC"}
+    },
+    {
+      "index": 4,
+      "name": "SSD用 ヒートシンク（Crucial P3 Plus 対応）",
+      "url": "https://store.shopping.yahoo.co.jp/shop-d/heatsink.html",
+      "inStock": true,
+      "condition": "new",
+      "price": 1200,
+      "shipping": {"code": 3, "name": "条件付き送料無料"},
+      "janCode": "4006381333931",
+      "seller": {"sellerId": "shop-d", "name": "ショップD", "review": {"rate": 4.0, "count": 50}}
+    }
+  ]
+}

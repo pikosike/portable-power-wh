@@ -1,0 +1,16 @@
+# 生成物（GitHub Actions が毎回作り直す）
+dist/
+dist-demo/
+demo-data/
+
+# 秘密の値（APIキーなど）。絶対に公開しない
+.env
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+
+# その他
+*.tmp
+.playwright-mcp/

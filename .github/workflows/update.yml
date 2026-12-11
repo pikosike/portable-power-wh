@@ -1,0 +1,97 @@
+name: 毎日の価格更新とサイト公開
+
+on:
+  schedule:
+    # 毎日 7:47（日本時間）に実行。PCパーツのサイト（6:17開始）と時刻をずらしています。
+    # GitHub側の混雑で数十分遅れることがあります
+    - cron: "47 22 * * *"
+  workflow_dispatch:
+    inputs:
+      skip_update:
+        description: "価格は取得せず、サイトの作り直しと公開だけ行う"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # 取得した価格データをリポジトリに保存するため
+  pages: write      # GitHub Pages に公開するため
+  id-token: write
+
+concurrency:
+  group: powerlog-update
+  cancel-in-progress: false
+
+jobs:
+  update-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: コードを取得
+        uses: actions/checkout@v6
+
+      - name: GitHub Pages の公開URLを確認
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: テスト（壊れたコードは公開しない）
+        run: python3 -m unittest discover -s tests -t .
+
+      - name: 価格データを更新
+        id: update
+        if: github.event_name == 'schedule' || !inputs.skip_update
+        continue-on-error: true
+        env:
+          YAHOO_APP_ID: ${{ secrets.YAHOO_APP_ID }}
+        run: python3 -m powerlog update --max-minutes 40
+
+      - name: データを保存（コミット）
+        if: steps.update.outcome != 'skipped'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 更新が最初から失敗すると data が空のままなので、git add がエラーにならないようにする
+          mkdir -p data
+          git add data
+          if git diff --cached --quiet; then
+            echo "データの変更はありません"
+            exit 0
+          fi
+          git commit -q -m "data: $(TZ=Asia/Tokyo date +%F) の価格を記録"
+          for i in 1 2 3; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 10
+          done
+          echo "::error::データの保存（push）に失敗しました"
+          exit 1
+
+      - name: サイトを生成
+        env:
+          SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}
+          VC_SID: ${{ secrets.VC_SID }}
+          VC_PID: ${{ secrets.VC_PID }}
+          RAKUTEN_AFFILIATE_ID: ${{ secrets.RAKUTEN_AFFILIATE_ID }}
+          AMAZON_TAG: ${{ secrets.AMAZON_TAG }}
+          GOOGLE_SITE_VERIFICATION: ${{ secrets.GOOGLE_SITE_VERIFICATION }}
+          EXTRA_HEAD_HTML: ${{ secrets.EXTRA_HEAD_HTML }}
+        run: python3 -m powerlog build --out dist
+
+      - name: リンク切れなどを検査
+        run: python3 -m powerlog check dist
+
+      - name: 公開用にまとめる
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+      - name: GitHub Pages に公開
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+      - name: 価格の更新に失敗したら知らせる
+        if: steps.update.outcome == 'failure'
+        run: |
+          echo "::error title=価格データの更新に失敗しました::「価格データを更新」のログを確認してください。サイトは前回までのデータで公開されています。"
+          exit 1

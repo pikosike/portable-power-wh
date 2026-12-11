@@ -1,0 +1,194 @@
+# ポータブル電源 Wh単価ログ 設定ファイル
+#
+# ・ここに書くのは「公開されても困らない設定」だけです。
+# ・APIキーやアフィリエイトIDは GitHub の Secrets（ローカルでは .env）に入れます。
+# ・書き換えて GitHub に送る（push する）と、次の自動実行から反映されます。
+
+[site]
+name = "ポータブル電源 Wh単価ログ"
+tagline = "ポータブル電源を「1Whあたりの価格（Wh単価）」で比べたランキングと、その推移を、通販最安値から毎日記録しています。"
+# 公開URL。GitHub Actions では自動で入るので空のままでOK（独自ドメインを使うときだけ記入）
+url = ""
+# サイトの運営者表記
+operator = "ポータブル電源 Wh単価ログ運営"
+# 問い合わせ先URL（GitHub の Issues ページや問い合わせフォームのURL）。空なら表示しません
+contact_url = ""
+
+[tracking]
+max_products = 400              # 追跡する機種数の上限（1機種につき1日1回APIを呼ぶ）
+new_products_per_run = 60       # 1回の実行で新しく追加する機種数の上限（約7日で上限に届く）
+request_interval_sec = 1.1      # APIの利用制限（1秒に1回）を守るための間隔
+offers_per_query = 30           # 1機種あたりに取得するショップ数
+discover_results = 50           # 新しい機種探しで1回に取得する件数
+index_min_days = 7              # 記録がこの日数たまるまで検索エンジンに載せない（中身の薄いページを避けるため）
+retire_after_missing_days = 30  # 在庫が見つからない日がこれだけ続いたら追跡を休止（その後は週1回だけ再確認）
+
+# ---------------------------------------------------------------------------
+# 新しい機種の探し方
+#   queries       : この言葉で Yahoo!ショッピングを検索し、人気の機種を自動で追加します
+#                   （商品名から容量（Wh）を読み取れたものだけ。セット品・拡張バッテリーは追加しません）
+#   price_from/to : この範囲外の価格の商品は追加しません
+#   exclude_words : 商品名にこの言葉を含む出品は、追加も価格の記録もしません
+# 検索語を変えたら python -m powerlog preview で、どんな商品が拾われるかを確認できます
+# ---------------------------------------------------------------------------
+[discovery]
+queries = [
+  "ポータブル電源",
+  "ポータブル電源 大容量",
+  "ポータブル電源 リン酸鉄",
+  "ポータブル電源 小型",
+  "ポータブル電源 500Wh",
+  "ポータブル電源 1000Wh",
+  "ポータブル電源 2000Wh",
+  "ポータブル電源 EcoFlow",
+  "ポータブル電源 Jackery",
+  "ポータブル電源 Anker",
+  "ポータブル電源 BLUETTI",
+  "ポータブル電源 DJI",
+]
+price_from = 8000
+price_to = 1000000
+exclude_words = ["中古", "ジャンク", "訳あり", "展示品", "アウトレット", "再生品", "リファービッシュ", "整備品", "修理",
+                 "収納ケース", "収納バッグ", "専用ケース", "専用カバー", "保護カバー", "レンタル"]
+
+# ---------------------------------------------------------------------------
+# ランキングの絞り込み（それぞれ専用のページができます）
+#   min_wh / max_wh : 容量（Wh）の範囲
+#   lfp             : true ならリン酸鉄リチウム電池の機種だけ
+#   min_output_w    : 定格出力（W）の下限
+#   nav             : 画面上部のメニューに出す短い名前
+# ---------------------------------------------------------------------------
+[[segments]]
+slug = "small"
+name = "小型（500Wh未満）"
+nav = "小型"
+description = "スマホ・ノートPCの充電や、キャンプでの照明・扇風機など、持ち運びを優先したい人向けの容量帯です。"
+max_wh = 499
+
+[[segments]]
+slug = "mid"
+name = "中型（500〜999Wh）"
+nav = "中型"
+description = "車中泊や1泊のキャンプ、停電時のスマホ・照明・小型家電に使われることが多い容量帯です。"
+min_wh = 500
+max_wh = 999
+
+[[segments]]
+slug = "large"
+name = "大容量（1000〜1999Wh）"
+nav = "大容量"
+description = "停電対策として冷蔵庫や電気毛布などを長めに動かしたい人に選ばれることが多い容量帯です。"
+min_wh = 1000
+max_wh = 1999
+
+[[segments]]
+slug = "xl"
+name = "特大（2000Wh以上）"
+nav = "特大"
+description = "家庭のバックアップ電源として、複数の家電を長時間使いたい人向けの容量帯です。"
+min_wh = 2000
+
+[[segments]]
+slug = "lfp"
+name = "リン酸鉄リチウム電池の機種"
+nav = "リン酸鉄"
+description = "リン酸鉄リチウム（LiFePO4）電池は、繰り返し充電できる回数が多く、長く使いたい人に選ばれています。商品名にリン酸鉄と書かれている機種だけを比べています。"
+lfp = true
+
+[[segments]]
+slug = "lfp-1000"
+name = "リン酸鉄・1000Wh以上"
+nav = "リン酸鉄1000Wh+"
+description = "長く使えるリン酸鉄リチウム電池で、容量が1000Wh以上の機種です。停電対策用に長く置いておきたい人向けの組み合わせです。"
+min_wh = 1000
+lfp = true
+
+[[segments]]
+slug = "1500w"
+name = "定格出力1500W以上"
+nav = "1500W以上"
+description = "電子レンジ・ドライヤー・電気ケトルなど、消費電力の大きい家電を使いたいときの目安です。定格出力は商品名から読み取れた機種だけを比べています。"
+min_output_w = 1500
+
+# ---------------------------------------------------------------------------
+# メーカー（商品名にどれかの aliases が含まれていれば、そのメーカーの機種として扱います）
+# ---------------------------------------------------------------------------
+[[brands]]
+slug = "ecoflow"
+name = "EcoFlow"
+aliases = ["EcoFlow", "エコフロー"]
+
+[[brands]]
+slug = "jackery"
+name = "Jackery"
+aliases = ["Jackery", "ジャクリ"]
+
+[[brands]]
+slug = "anker"
+name = "Anker"
+aliases = ["Anker", "アンカー"]
+
+[[brands]]
+slug = "bluetti"
+name = "BLUETTI"
+aliases = ["BLUETTI", "ブルーティ"]
+
+[[brands]]
+slug = "dji"
+name = "DJI"
+aliases = ["DJI"]
+
+[[brands]]
+slug = "dabbsson"
+name = "Dabbsson"
+aliases = ["Dabbsson", "ダブソン"]
+
+[[brands]]
+slug = "allpowers"
+name = "ALLPOWERS"
+aliases = ["ALLPOWERS", "オールパワーズ"]
+
+[[brands]]
+slug = "jvc"
+name = "JVCケンウッド（Victor）"
+aliases = ["JVC", "ケンウッド", "Victor", "ビクター"]
+
+[[brands]]
+slug = "powerarq"
+name = "PowerArQ"
+aliases = ["PowerArQ", "パワーアーク"]
+
+[[brands]]
+slug = "fossibot"
+name = "FOSSiBOT"
+aliases = ["FOSSiBOT"]
+
+[[brands]]
+slug = "vtoman"
+name = "VTOMAN"
+aliases = ["VTOMAN"]
+
+[[brands]]
+slug = "oukitel"
+name = "OUKITEL"
+aliases = ["OUKITEL"]
+
+[[brands]]
+slug = "growatt"
+name = "Growatt"
+aliases = ["Growatt"]
+
+# ---------------------------------------------------------------------------
+# 機種ごとの直し書き（商品名からの読み取りが間違っているとき）
+#   [products."JANコード"]
+#   name        = "表示する商品名"
+#   capacity_wh = 1024        # 容量（Wh）
+#   output_w    = 1500        # 定格出力（W）
+#   lfp         = true        # リン酸鉄リチウム電池なら true
+#   kind        = ""          # "" は単品。"solar"＝ソーラーパネルとのセット、"battery"＝拡張バッテリー、"pack"＝まとめ売り
+#   brand       = "ecoflow"   # 上の [[brands]] の slug
+#   exclude     = true        # この機種をサイトから外す
+# 読み取り結果の一覧は python -m powerlog specs で見られます
+# ---------------------------------------------------------------------------
+# [products."4580000000000"]
+# capacity_wh = 1024
