@@ -48,7 +48,7 @@
     "shipping": 2,
     "shop": "プロキュアエース",
     "shop_rate": 4.72,
-    "shop_reviews": 5726,
+    "shop_reviews": 5732,
     "url": "https://store.shopping.yahoo.co.jp/procure-a/686-5593.html"
    },
    {
@@ -56,7 +56,7 @@
     "shipping": 2,
     "shop": "ハンズコテラ Yahoo!ショップ",
     "shop_rate": 4.69,
-    "shop_reviews": 4578,
+    "shop_reviews": 4579,
     "url": "https://store.shopping.yahoo.co.jp/handskotera/je-2000d.html"
    }
   ],
@@ -66,7 +66,7 @@
     "shipping": 2,
     "shop": "ハンズコテラ Yahoo!ショップ",
     "shop_rate": 4.69,
-    "shop_reviews": 4578,
+    "shop_reviews": 4579,
     "url": "https://store.shopping.yahoo.co.jp/handskotera/je-1800a.html"
    },
    {
@@ -90,7 +90,7 @@
     "shipping": 2,
     "shop": "プロキュアエース",
     "shop_rate": 4.72,
-    "shop_reviews": 5726,
+    "shop_reviews": 5732,
     "url": "https://store.shopping.yahoo.co.jp/procure-a/697-4208.html"
    },
    {
@@ -102,16 +102,7 @@
     "url": "https://store.shopping.yahoo.co.jp/a1-shop/54-8590-96.html"
    }
   ],
-  "0810182245751": [
-   {
-    "price": 119990,
-    "shipping": 2,
-    "shop": "はるかぜ商店",
-    "shop_rate": 4.79,
-    "shop_reviews": 141,
-    "url": "https://store.shopping.yahoo.co.jp/harukaze-shouten/jackery2000new.html"
-   }
-  ],
+  "0810182245751": [],
   "0854275007987": [
    {
     "price": 46800,
@@ -136,7 +127,7 @@
     "shipping": 2,
     "shop": "オートワークヤフー店",
     "shop_rate": 4.79,
-    "shop_reviews": 10026,
+    "shop_reviews": 10029,
     "url": "https://store.shopping.yahoo.co.jp/autowork/4518707296870.html"
    },
    {
@@ -236,7 +227,7 @@
     "shipping": 2,
     "shop": "サンドラッグe-shop",
     "shop_rate": 4.49,
-    "shop_reviews": 55010,
+    "shop_reviews": 55028,
     "url": "https://store.shopping.yahoo.co.jp/sundrugec/4541887020225.html"
    },
    {
@@ -304,7 +295,7 @@
     "shipping": 2,
     "shop": "ミナトワークス",
     "shop_rate": 4.73,
-    "shop_reviews": 40842,
+    "shop_reviews": 40849,
     "url": "https://store.shopping.yahoo.co.jp/minatodenki/mt-0019311.html"
    }
   ],
@@ -314,7 +305,7 @@
     "shipping": 2,
     "shop": "プロキュアエース",
     "shop_rate": 4.72,
-    "shop_reviews": 5726,
+    "shop_reviews": 5732,
     "url": "https://store.shopping.yahoo.co.jp/procure-a/406-7923.html"
    },
    {
@@ -356,7 +347,7 @@
     "shipping": 2,
     "shop": "便利雑貨のCOCONIAL(ココニアル)",
     "shop_rate": 4.7,
-    "shop_reviews": 3515,
+    "shop_reviews": 3517,
     "url": "https://store.shopping.yahoo.co.jp/coconial/a1721511.html"
    },
    {
@@ -390,7 +381,7 @@
     "shipping": 2,
     "shop": "便利雑貨のCOCONIAL(ココニアル)",
     "shop_rate": 4.7,
-    "shop_reviews": 3515,
+    "shop_reviews": 3517,
     "url": "https://store.shopping.yahoo.co.jp/coconial/a1294061.html"
    }
   ],
@@ -408,7 +399,7 @@
     "shipping": 2,
     "shop": "ディーショップワン Yahoo!店",
     "shop_rate": 4.67,
-    "shop_reviews": 941,
+    "shop_reviews": 942,
     "url": "https://store.shopping.yahoo.co.jp/dshopone-y/4571411217234.html"
    },
    {
@@ -416,7 +407,7 @@
     "shipping": 2,
     "shop": "Anker 公式ストア ヤフー店",
     "shop_rate": 4.72,
-    "shop_reviews": 9167,
+    "shop_reviews": 9173,
     "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1754511.html"
    },
    {
@@ -438,6 +429,14 @@
   ],
   "4571411217258": [
    {
+    "price": 44800,
+    "shipping": 2,
+    "shop": "株式会社トレンドライン",
+    "shop_rate": 4.73,
+    "shop_reviews": 742,
+    "url": "https://store.shopping.yahoo.co.jp/trendline/4571411217258.html"
+   },
+   {
     "price": 44900,
     "shipping": 2,
     "shop": "雑貨やぁ!com",
@@ -450,7 +449,7 @@
     "shipping": 2,
     "shop": "株式会社尾崎商店",
     "shop_rate": 4.63,
-    "shop_reviews": 926,
+    "shop_reviews": 927,
     "url": "https://store.shopping.yahoo.co.jp/ozaki/a17535z1.html"
    }
   ],
@@ -460,7 +459,7 @@
     "shipping": 2,
     "shop": "株式会社尾崎商店",
     "shop_rate": 4.63,
-    "shop_reviews": 926,
+    "shop_reviews": 927,
     "url": "https://store.shopping.yahoo.co.jp/ozaki/a1754511.html"
    },
    {
@@ -510,7 +509,7 @@
     "shipping": 2,
     "shop": "Anker 公式ストア ヤフー店",
     "shop_rate": 4.72,
-    "shop_reviews": 9165,
+    "shop_reviews": 9173,
     "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1722.html"
    },
    {
@@ -518,19 +517,11 @@
     "shipping": 2,
     "shop": "PodPark Yahoo!店",
     "shop_rate": 4.4,
-    "shop_reviews": 5525,
+    "shop_reviews": 5526,
     "url": "https://store.shopping.yahoo.co.jp/podpark/4571411221002.html"
    }
   ],
   "4571411221040": [
-   {
-    "price": 22990,
-    "shipping": 2,
-    "shop": "はるかぜ商店",
-    "shop_rate": 4.79,
-    "shop_reviews": 141,
-    "url": "https://store.shopping.yahoo.co.jp/harukaze-shouten/anker-c300dc-black.html"
-   },
    {
     "price": 29906,
     "shipping": 2,
@@ -560,8 +551,16 @@
     "shipping": 2,
     "shop": "Anker 公式ストア ヤフー店",
     "shop_rate": 4.72,
-    "shop_reviews": 9165,
+    "shop_reviews": 9173,
     "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1726.html"
+   },
+   {
+    "price": 40240,
+    "shipping": 2,
+    "shop": "PodPark Yahoo!店",
+    "shop_rate": 4.4,
+    "shop_reviews": 5526,
+    "url": "https://store.shopping.yahoo.co.jp/podpark/4571411221040.html"
    }
   ],
   "4571461862422": [
@@ -594,7 +593,7 @@
     "shipping": 1,
     "shop": "プロキュアエース",
     "shop_rate": 4.72,
-    "shop_reviews": 5726,
+    "shop_reviews": 5732,
     "url": "https://store.shopping.yahoo.co.jp/procure-a/426-5499.html"
    }
   ],
@@ -604,7 +603,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/4571461863702-21-74495.html"
    },
    {
@@ -664,7 +663,7 @@
     "shipping": 2,
     "shop": "NEXT!",
     "shop_rate": 4.49,
-    "shop_reviews": 9920,
+    "shop_reviews": 9922,
     "url": "https://store.shopping.yahoo.co.jp/murauchi3/4571582085069.html"
    },
    {
@@ -710,7 +709,7 @@
     "shipping": 2,
     "shop": "NEXT!",
     "shop_rate": 4.49,
-    "shop_reviews": 9920,
+    "shop_reviews": 9922,
     "url": "https://store.shopping.yahoo.co.jp/murauchi3/4571582085687.html"
    },
    {
@@ -723,6 +722,22 @@
    }
   ],
   "4571651001341": [
+   {
+    "price": 78800,
+    "shipping": 2,
+    "shop": "D-SHOP ONE",
+    "shop_rate": 4.41,
+    "shop_reviews": 1888,
+    "url": "https://store.shopping.yahoo.co.jp/dshopone/4571651001341.html"
+   },
+   {
+    "price": 78800,
+    "shipping": 2,
+    "shop": "ディーショップワン Yahoo!店",
+    "shop_rate": 4.67,
+    "shop_reviews": 942,
+    "url": "https://store.shopping.yahoo.co.jp/dshopone-y/4571651001341.html"
+   },
    {
     "price": 96900,
     "shipping": 2,
@@ -746,22 +761,6 @@
     "shop_rate": 4.72,
     "shop_reviews": 1601,
     "url": "https://store.shopping.yahoo.co.jp/snet/ak-c1000-gen2.html"
-   },
-   {
-    "price": 110755,
-    "shipping": 2,
-    "shop": "PC&家電CaravanYU Yahoo!店",
-    "shop_rate": 4.39,
-    "shop_reviews": 38984,
-    "url": "https://store.shopping.yahoo.co.jp/pc-express/4571651001341.html"
-   },
-   {
-    "price": 118100,
-    "shipping": 2,
-    "shop": "LOHACO by アスクル",
-    "shop_rate": 4.71,
-    "shop_reviews": 32892,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jwj4737/"
    }
   ],
   "4571651001358": [
@@ -778,7 +777,7 @@
     "shipping": 2,
     "shop": "ディーショップワン Yahoo!店",
     "shop_rate": 4.67,
-    "shop_reviews": 941,
+    "shop_reviews": 942,
     "url": "https://store.shopping.yahoo.co.jp/dshopone-y/4571651001358.html"
    },
    {
@@ -836,7 +835,7 @@
     "shipping": 2,
     "shop": "PodPark Yahoo!店",
     "shop_rate": 4.4,
-    "shop_reviews": 5525,
+    "shop_reviews": 5526,
     "url": "https://store.shopping.yahoo.co.jp/podpark/4571651010138.html"
    }
   ],
@@ -878,7 +877,7 @@
     "shipping": 2,
     "shop": "Anker 公式ストア ヤフー店",
     "shop_rate": 4.72,
-    "shop_reviews": 9165,
+    "shop_reviews": 9173,
     "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1783-2.html"
    }
   ],
@@ -888,7 +887,7 @@
     "shipping": 2,
     "shop": "Anker 公式ストア ヤフー店",
     "shop_rate": 4.72,
-    "shop_reviews": 9165,
+    "shop_reviews": 9173,
     "url": "https://store.shopping.yahoo.co.jp/ankerdirect/as220.html"
    }
   ],
@@ -906,7 +905,7 @@
     "shipping": 2,
     "shop": "MANSHIN",
     "shop_rate": 4.71,
-    "shop_reviews": 1343,
+    "shop_reviews": 1344,
     "url": "https://store.shopping.yahoo.co.jp/manshin/013286.html"
    }
   ],
@@ -916,7 +915,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/4582739520043-21-74495.html"
    },
    {
@@ -932,7 +931,7 @@
     "shipping": 2,
     "shop": "ヤマダデンキ Yahoo!店",
     "shop_rate": 4.3,
-    "shop_reviews": 78520,
+    "shop_reviews": 78557,
     "url": "https://store.shopping.yahoo.co.jp/yamada-denki/530489016.html"
    },
    {
@@ -940,7 +939,7 @@
     "shipping": 2,
     "shop": "ベスト電器Yahoo!店",
     "shop_rate": 4.46,
-    "shop_reviews": 11624,
+    "shop_reviews": 11626,
     "url": "https://store.shopping.yahoo.co.jp/best-denki/530489016.html"
    },
    {
@@ -958,7 +957,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/4582739520357-21-74496.html"
    },
    {
@@ -974,24 +973,24 @@
     "shipping": 2,
     "shop": "ヤマダデンキ Yahoo!店",
     "shop_rate": 4.3,
-    "shop_reviews": 78520,
+    "shop_reviews": 78557,
     "url": "https://store.shopping.yahoo.co.jp/yamada-denki/530494010.html"
    },
    {
     "price": 53700,
     "shipping": 2,
-    "shop": "キムラヤYahoo!店",
-    "shop_rate": 4.6,
-    "shop_reviews": 5271,
-    "url": "https://store.shopping.yahoo.co.jp/kimuraya-select/530494010.html"
+    "shop": "デンキチWeb Yahoo!店",
+    "shop_rate": 4.76,
+    "shop_reviews": 16900,
+    "url": "https://store.shopping.yahoo.co.jp/denkichiweb/4582739520357.html"
    },
    {
     "price": 53700,
     "shipping": 2,
-    "shop": "キムラヤテック ヤフー店",
-    "shop_rate": 4.39,
-    "shop_reviews": 3143,
-    "url": "https://store.shopping.yahoo.co.jp/e-wellness/530494010.html"
+    "shop": "キムラヤYahoo!店",
+    "shop_rate": 4.59,
+    "shop_reviews": 5272,
+    "url": "https://store.shopping.yahoo.co.jp/kimuraya-select/530494010.html"
    }
   ],
   "4582739520364": [
@@ -1000,7 +999,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/4582739520364-21-74497.html"
    },
    {
@@ -1016,7 +1015,7 @@
     "shipping": 2,
     "shop": "ヤマダデンキ Yahoo!店",
     "shop_rate": 4.3,
-    "shop_reviews": 78520,
+    "shop_reviews": 78557,
     "url": "https://store.shopping.yahoo.co.jp/yamada-denki/530490012.html"
    },
    {
@@ -1024,7 +1023,7 @@
     "shipping": 2,
     "shop": "ベスト電器Yahoo!店",
     "shop_rate": 4.46,
-    "shop_reviews": 11624,
+    "shop_reviews": 11626,
     "url": "https://store.shopping.yahoo.co.jp/best-denki/530490012.html"
    },
    {
@@ -1042,7 +1041,7 @@
     "shipping": 2,
     "shop": "BLUETTI JAPAN ヤフーショップ",
     "shop_rate": 4.61,
-    "shop_reviews": 538,
+    "shop_reviews": 539,
     "url": "https://store.shopping.yahoo.co.jp/poweroak/yahjp-ac70.html"
    }
   ],
@@ -1052,7 +1051,7 @@
     "shipping": 2,
     "shop": "BLUETTI JAPAN ヤフーショップ",
     "shop_rate": 4.61,
-    "shop_reviews": 538,
+    "shop_reviews": 539,
     "url": "https://store.shopping.yahoo.co.jp/poweroak/ac240p-jp-gy-bl-yahjp-01.html"
    }
   ],
@@ -1070,7 +1069,7 @@
     "shipping": 2,
     "shop": "NEXT!",
     "shop_rate": 4.49,
-    "shop_reviews": 9920,
+    "shop_reviews": 9922,
     "url": "https://store.shopping.yahoo.co.jp/murauchi3/4582739521149.html"
    }
   ],
@@ -1080,7 +1079,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/4582739521262-21-74495.html"
    }
   ],
@@ -1090,7 +1089,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/4582739521675-21-74495.html"
    }
   ],
@@ -1160,7 +1159,7 @@
     "shipping": 2,
     "shop": "ハンズコテラ Yahoo!ショップ",
     "shop_rate": 4.69,
-    "shop_reviews": 4578,
+    "shop_reviews": 4579,
     "url": "https://store.shopping.yahoo.co.jp/handskotera/je-1000e-wh.html"
    }
   ],
@@ -1178,7 +1177,7 @@
     "shipping": 2,
     "shop": "ダイユーエイト.com",
     "shop_rate": 4.62,
-    "shop_reviews": 6196,
+    "shop_reviews": 6201,
     "url": "https://store.shopping.yahoo.co.jp/daiyu8/4595988185161.html"
    },
    {
@@ -1220,7 +1219,7 @@
     "shipping": 2,
     "shop": "ダイユーエイト.com",
     "shop_rate": 4.62,
-    "shop_reviews": 6196,
+    "shop_reviews": 6201,
     "url": "https://store.shopping.yahoo.co.jp/daiyu8/4595988185178.html"
    },
    {
@@ -1262,7 +1261,7 @@
     "shipping": 2,
     "shop": "ダイユーエイト.com",
     "shop_rate": 4.62,
-    "shop_reviews": 6196,
+    "shop_reviews": 6201,
     "url": "https://store.shopping.yahoo.co.jp/daiyu8/4595988185185.html"
    },
    {
@@ -1292,7 +1291,7 @@
   ],
   "4895251600729": [
    {
-    "price": 19789,
+    "price": 18651,
     "shipping": 2,
     "shop": "電子問屋",
     "shop_rate": 4.58,
@@ -1300,11 +1299,19 @@
     "url": "https://store.shopping.yahoo.co.jp/densidonya/4895251600729.html"
    },
    {
+    "price": 18662,
+    "shipping": 1,
+    "shop": "ECJOY!",
+    "shop_rate": 4.2,
+    "shop_reviews": 10497,
+    "url": "https://store.shopping.yahoo.co.jp/ecj/19626587.html"
+   },
+   {
     "price": 19800,
     "shipping": 2,
     "shop": "株式会社尾崎商店",
     "shop_rate": 4.63,
-    "shop_reviews": 926,
+    "shop_reviews": 927,
     "url": "https://store.shopping.yahoo.co.jp/ozaki/zmr600-jp.html"
    }
   ],
@@ -1432,7 +1439,7 @@
     "shipping": 2,
     "shop": "ヤマダデンキ Yahoo!店",
     "shop_rate": 4.3,
-    "shop_reviews": 78533,
+    "shop_reviews": 78557,
     "url": "https://store.shopping.yahoo.co.jp/yamada-denki/530853015.html"
    }
   ],
@@ -1450,7 +1457,7 @@
     "shipping": 2,
     "shop": "ディーショップワン Yahoo!店",
     "shop_rate": 4.67,
-    "shop_reviews": 941,
+    "shop_reviews": 942,
     "url": "https://store.shopping.yahoo.co.jp/dshopone-y/4895251630023.html"
    },
    {
@@ -1462,20 +1469,20 @@
     "url": "https://store.shopping.yahoo.co.jp/idea-marche/efdelta3p-jp-cbox.html"
    },
    {
-    "price": 83990,
-    "shipping": 2,
-    "shop": "はるかぜ商店",
-    "shop_rate": 4.79,
-    "shop_reviews": 141,
-    "url": "https://store.shopping.yahoo.co.jp/harukaze-shouten/4895251630023.html"
-   },
-   {
     "price": 91746,
     "shipping": 2,
     "shop": "住設と電材の洛電マート Yahoo!店",
     "shop_rate": 4.71,
     "shop_reviews": 1946,
     "url": "https://store.shopping.yahoo.co.jp/rakudenmart/efdelta3p-jp-cbox.html"
+   },
+   {
+    "price": 92594,
+    "shipping": 2,
+    "shop": "住設と電材の洛電マート plus",
+    "shop_rate": 4.74,
+    "shop_reviews": 3874,
+    "url": "https://store.shopping.yahoo.co.jp/rakurakumarket/efdelta3p-jp-cbox.html"
    }
   ],
   "4895251636506": [
@@ -1484,7 +1491,7 @@
     "shipping": 2,
     "shop": "XPRICE Yahoo!店",
     "shop_rate": 4.61,
-    "shop_reviews": 42368,
+    "shop_reviews": 42388,
     "url": "https://store.shopping.yahoo.co.jp/aprice/4895251636506.html"
    },
    {
@@ -1500,7 +1507,7 @@
     "shipping": 2,
     "shop": "コメリドットコム",
     "shop_rate": 4.22,
-    "shop_reviews": 26883,
+    "shop_reviews": 26888,
     "url": "https://store.shopping.yahoo.co.jp/komeri/4895251636506.html"
    },
    {
@@ -1522,12 +1529,12 @@
   ],
   "4895251655286": [
    {
-    "price": 59990,
+    "price": 59800,
     "shipping": 2,
-    "shop": "はるかぜ商店",
-    "shop_rate": 4.79,
-    "shop_reviews": 141,
-    "url": "https://store.shopping.yahoo.co.jp/harukaze-shouten/ecoflow-delta3-classic.html"
+    "shop": "アイディアマルシェ",
+    "shop_rate": 4.52,
+    "shop_reviews": 254,
+    "url": "https://store.shopping.yahoo.co.jp/idea-marche/efdelta3c-jp-l.html"
    },
    {
     "price": 62800,
@@ -1636,7 +1643,7 @@
     "shipping": 2,
     "shop": "ディーショップワン Yahoo!店",
     "shop_rate": 4.67,
-    "shop_reviews": 941,
+    "shop_reviews": 942,
     "url": "https://store.shopping.yahoo.co.jp/dshopone-y/4895251664073.html"
    },
    {
@@ -1678,7 +1685,7 @@
     "shipping": 2,
     "shop": "イーベスト",
     "shop_rate": 4.37,
-    "shop_reviews": 105316,
+    "shop_reviews": 105326,
     "url": "https://store.shopping.yahoo.co.jp/ebest/4895251664363.html"
    },
    {
@@ -1694,7 +1701,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/4895251664363-21-74496.html"
    },
    {
@@ -1796,11 +1803,11 @@
   ],
   "4897082669302": [
    {
-    "price": 62800,
+    "price": 59800,
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/4897082669302-21-74495.html"
    },
    {
@@ -1816,7 +1823,7 @@
     "shipping": 2,
     "shop": "KURUMAdeCOCOオンラインストア",
     "shop_rate": 4.72,
-    "shop_reviews": 1654,
+    "shop_reviews": 1655,
     "url": "https://store.shopping.yahoo.co.jp/kurumadecoco/delta2.html"
    },
    {
@@ -1824,7 +1831,7 @@
     "shipping": 2,
     "shop": "ハンズコテラ Yahoo!ショップ",
     "shop_rate": 4.69,
-    "shop_reviews": 4578,
+    "shop_reviews": 4579,
     "url": "https://store.shopping.yahoo.co.jp/handskotera/zmr330jp.html"
    },
    {
@@ -1842,16 +1849,8 @@
     "shipping": 2,
     "shop": "どっとカエールプラスワン",
     "shop_rate": 4.67,
-    "shop_reviews": 251,
+    "shop_reviews": 252,
     "url": "https://store.shopping.yahoo.co.jp/dotkae-ru02/035-04132.html"
-   },
-   {
-    "price": 65700,
-    "shipping": 2,
-    "shop": "hit-market",
-    "shop_rate": 4.42,
-    "shop_reviews": 16773,
-    "url": "https://store.shopping.yahoo.co.jp/hit-market/pdg-500.html"
    },
    {
     "price": 71500,
@@ -1944,7 +1943,7 @@
     "shipping": 2,
     "shop": "プロキュアエース",
     "shop_rate": 4.72,
-    "shop_reviews": 5726,
+    "shop_reviews": 5732,
     "url": "https://store.shopping.yahoo.co.jp/procure-a/706-3726.html"
    },
    {
@@ -1959,8 +1958,8 @@
     "price": 116600,
     "shipping": 2,
     "shop": "部品屋さんYahoo!店",
-    "shop_rate": 4.59,
-    "shop_reviews": 266,
+    "shop_rate": 4.6,
+    "shop_reviews": 267,
     "url": "https://store.shopping.yahoo.co.jp/buhinyasan/nchd-lpe-e2000ln.html"
    }
   ],
@@ -2028,7 +2027,7 @@
     "shipping": 2,
     "shop": "柴商SHIBASHOプライム店",
     "shop_rate": 4.9,
-    "shop_reviews": 115,
+    "shop_reviews": 116,
     "url": "https://store.shopping.yahoo.co.jp/4840/s734702.html"
    },
    {
@@ -2044,7 +2043,7 @@
     "shipping": 2,
     "shop": "測定器・工具のイーデンキ",
     "shop_rate": 4.39,
-    "shop_reviews": 24287,
+    "shop_reviews": 24291,
     "url": "https://store.shopping.yahoo.co.jp/edenki/ed5733905.html"
    }
   ],
@@ -2078,7 +2077,7 @@
     "shipping": 2,
     "shop": "家電と住宅設備の取替ドットコム",
     "shop_rate": 4.6,
-    "shop_reviews": 15558,
+    "shop_reviews": 15561,
     "url": "https://store.shopping.yahoo.co.jp/torikae-com/ps720aa-w.html"
    },
    {
@@ -2086,7 +2085,7 @@
     "shipping": 2,
     "shop": "家電と住宅設備のジュプロ",
     "shop_rate": 4.6,
-    "shop_reviews": 8019,
+    "shop_reviews": 8020,
     "url": "https://store.shopping.yahoo.co.jp/y-jyupro/ps720aa-w.html"
    }
   ],
@@ -2096,7 +2095,7 @@
     "shipping": 2,
     "shop": "アイリスプラザ Yahoo!店",
     "shop_rate": 4.42,
-    "shop_reviews": 106554,
+    "shop_reviews": 106564,
     "url": "https://store.shopping.yahoo.co.jp/irisplaza/113059.html"
    },
    {
@@ -2188,7 +2187,7 @@
   ],
   "4975769481147": [
    {
-    "price": 29440,
+    "price": 36800,
     "shipping": 2,
     "shop": "JVCケンウッド公式 オンラインストア",
     "shop_rate": 4.79,
@@ -2252,7 +2251,7 @@
     "shipping": 2,
     "shop": "ファーストギア",
     "shop_rate": 4.71,
-    "shop_reviews": 41,
+    "shop_reviews": 42,
     "url": "https://store.shopping.yahoo.co.jp/gochi-shop/tr-7058695.html"
    },
    {
@@ -2260,7 +2259,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/6937224114562-21-74494.html"
    },
    {
@@ -2286,7 +2285,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/6937224115132-21-74495.html"
    },
    {
@@ -2328,7 +2327,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/6937224122796-21-74495.html"
    },
    {
@@ -2344,7 +2343,7 @@
     "shipping": 2,
     "shop": "ヤマダデンキ Yahoo!店",
     "shop_rate": 4.3,
-    "shop_reviews": 78520,
+    "shop_reviews": 78557,
     "url": "https://store.shopping.yahoo.co.jp/yamada-denki/530513018.html"
    },
    {
@@ -2359,8 +2358,8 @@
     "price": 69980,
     "shipping": 2,
     "shop": "キムラヤYahoo!店",
-    "shop_rate": 4.6,
-    "shop_reviews": 5271,
+    "shop_rate": 4.59,
+    "shop_reviews": 5272,
     "url": "https://store.shopping.yahoo.co.jp/kimuraya-select/530513018.html"
    }
   ],
@@ -2386,7 +2385,7 @@
     "shipping": 2,
     "shop": "ディーショップワン Yahoo!店",
     "shop_rate": 4.67,
-    "shop_reviews": 941,
+    "shop_reviews": 942,
     "url": "https://store.shopping.yahoo.co.jp/dshopone-y/6937224125704.html"
    },
    {
@@ -2412,7 +2411,7 @@
     "shipping": 2,
     "shop": "PCボンバー Yahoo!店",
     "shop_rate": 4.63,
-    "shop_reviews": 2904,
+    "shop_reviews": 2905,
     "url": "https://store.shopping.yahoo.co.jp/pcbomber/251526000054000.html"
    },
    {
@@ -2428,7 +2427,7 @@
     "shipping": 2,
     "shop": "ディーショップワン Yahoo!店",
     "shop_rate": 4.67,
-    "shop_reviews": 941,
+    "shop_reviews": 942,
     "url": "https://store.shopping.yahoo.co.jp/dshopone-y/6937224131453.html"
    },
    {
@@ -2444,7 +2443,7 @@
     "shipping": 2,
     "shop": "ファーストギア",
     "shop_rate": 4.71,
-    "shop_reviews": 41,
+    "shop_reviews": 42,
     "url": "https://store.shopping.yahoo.co.jp/gochi-shop/tr-7150495.html"
    }
   ],
@@ -2470,7 +2469,7 @@
     "shipping": 2,
     "shop": "アイリスプラザ Yahoo!店",
     "shop_rate": 4.42,
-    "shop_reviews": 106554,
+    "shop_reviews": 106568,
     "url": "https://store.shopping.yahoo.co.jp/irisplaza/7358643f.html"
    },
    {
@@ -2478,7 +2477,7 @@
     "shipping": 2,
     "shop": "メガストア Yahoo!店",
     "shop_rate": 4.45,
-    "shop_reviews": 92846,
+    "shop_reviews": 92859,
     "url": "https://store.shopping.yahoo.co.jp/petkan/m7358643.html"
    },
    {
@@ -2486,7 +2485,7 @@
     "shipping": 2,
     "shop": "ウエノ電器 Yahoo!店",
     "shop_rate": 4.55,
-    "shop_reviews": 27845,
+    "shop_reviews": 27848,
     "url": "https://store.shopping.yahoo.co.jp/insdenki-y/p7358643.html"
    }
   ],
@@ -2496,7 +2495,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/6937224168091-21-74494.html"
    },
    {
@@ -2520,7 +2519,7 @@
     "shipping": 2,
     "shop": "ディーライズ2号",
     "shop_rate": 4.66,
-    "shop_reviews": 4063,
+    "shop_reviews": 4066,
     "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000997169.html"
    },
    {
@@ -2528,7 +2527,7 @@
     "shipping": 2,
     "shop": "ECJOY!",
     "shop_rate": 4.2,
-    "shop_reviews": 10496,
+    "shop_reviews": 10497,
     "url": "https://store.shopping.yahoo.co.jp/ecj/22350685.html"
    }
   ],
@@ -2582,7 +2581,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/6941565993236-21-66263.html"
    },
    {
@@ -2632,7 +2631,7 @@
     "shipping": 2,
     "shop": "Joshin web",
     "shop_rate": 4.52,
-    "shop_reviews": 413767,
+    "shop_reviews": 413782,
     "url": "https://store.shopping.yahoo.co.jp/joshin/6972170010339-21-74495.html"
    },
    {
@@ -2647,8 +2646,8 @@
     "price": 119900,
     "shipping": 2,
     "shop": "ケーズデンキ Yahoo!ショップ",
-    "shop_rate": 4.77,
-    "shop_reviews": 27270,
+    "shop_rate": 4.76,
+    "shop_reviews": 27285,
     "url": "https://store.shopping.yahoo.co.jp/ksdenki/6972170010339.html"
    },
    {
@@ -2692,7 +2691,7 @@
     "shipping": 2,
     "shop": "ダイユーエイト.com",
     "shop_rate": 4.62,
-    "shop_reviews": 6196,
+    "shop_reviews": 6201,
     "url": "https://store.shopping.yahoo.co.jp/daiyu8/6975183210130.html"
    },
    {
