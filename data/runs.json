@@ -288,6 +288,23 @@
    "revived": 0,
    "skipped_for_time": 0,
    "started": "2026-12-26T08:16:09+09:00"
+  },
+  {
+   "added": 1,
+   "checked": 98,
+   "date": "2026-12-27",
+   "errors": 0,
+   "fatal": "",
+   "finished": "2026-12-27T08:19:28+09:00",
+   "missing": 2,
+   "notes": [],
+   "recorded": 96,
+   "rejected": 95,
+   "requests": 134,
+   "retired": 0,
+   "revived": 0,
+   "skipped_for_time": 0,
+   "started": "2026-12-27T08:11:29+09:00"
   }
  ]
 }
